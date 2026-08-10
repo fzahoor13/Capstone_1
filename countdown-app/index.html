@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Counting Down To You 💕</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+    <main class="app">
+        <button class="settings-btn" id="settingsBtn" title="Edit countdown" aria-label="Edit countdown">⚙️</button>
+
+        <header class="app-header">
+            <p class="eyebrow">counting down until I see</p>
+            <h1 id="personName">my best friend 💕</h1>
+        </header>
+
+        <section class="settings-panel" id="settingsPanel" hidden>
+            <label>
+                Their name
+                <input type="text" id="nameInput" placeholder="e.g. Sarah" maxlength="40">
+            </label>
+            <label>
+                The big day
+                <input type="date" id="dateInput">
+            </label>
+            <div class="settings-actions">
+                <button class="btn btn-primary" id="saveSettingsBtn">Save ✨</button>
+                <button class="btn" id="closeSettingsBtn">Cancel</button>
+            </div>
+        </section>
+
+        <section class="countdown" id="countdown">
+            <div class="time-box">
+                <span class="time-value" id="days">00</span>
+                <span class="time-label">days</span>
+            </div>
+            <div class="time-box">
+                <span class="time-value" id="hours">00</span>
+                <span class="time-label">hours</span>
+            </div>
+            <div class="time-box">
+                <span class="time-value" id="minutes">00</span>
+                <span class="time-label">min</span>
+            </div>
+            <div class="time-box">
+                <span class="time-value" id="seconds">00</span>
+                <span class="time-label">sec</span>
+            </div>
+        </section>
+
+        <p class="mood-message" id="moodMessage"></p>
+
+        <section class="gallery-card">
+            <div class="photo-frame" id="photoFrame">
+                <div class="photo-placeholder" id="photoPlaceholder">
+                    <span class="placeholder-emoji">🖼️💗</span>
+                    <p>Add photos of you two below and I'll shuffle them here!</p>
+                </div>
+                <img id="photoImg" class="photo-img" alt="A memory with your best friend" hidden>
+            </div>
+
+            <div class="gallery-controls">
+                <label class="btn btn-primary file-btn">
+                    📷 Add photos
+                    <input type="file" id="fileInput" accept="image/*" multiple hidden>
+                </label>
+                <button class="btn" id="shuffleBtn">🔀 Shuffle</button>
+                <button class="btn" id="nextBtn">➡️ Next</button>
+                <button class="btn btn-ghost" id="clearBtn">🗑️ Clear</button>
+            </div>
+            <p class="photo-count" id="photoCount"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
