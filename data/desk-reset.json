@@ -1,0 +1,100 @@
+{
+  "id": "desk-reset",
+  "title": "The Desk Reset",
+  "tagline": "Undo your desk in 14 days",
+  "audience": "For anyone who sits 8+ hours a day and feels it by 5pm.",
+  "accentColor": "#FF5A36",
+  "days": [
+    {
+      "day": 1,
+      "tag": "Baseline",
+      "text": "No exercise today — just observe. Note when your energy crashes today (most people: 2-4pm) and where you feel tightest at day's end (most common: hips, lower back, neck). Write both down. You'll compare against this on Day 7 and Day 14.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 2,
+      "tag": "Hip Unlock",
+      "text": "Couch stretch, 60 sec/side + kneeling hip flexor stretch, 45 sec/side. Sitting shortens your hip flexors all day; this reverses it. Do this right when you close your laptop, before you sit again for dinner.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 3,
+      "tag": "Glute Activation",
+      "text": "Glute bridges, 3x15 + standing glute squeezes (10 sec hold), 3x10. Sitting turns your glutes off for hours at a time — they stop firing properly, which is a big part of why your lower back picks up the slack and aches. Do this right before lunch, so the muscles that should support you are actually awake for the rest of the day.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 4,
+      "tag": "Posture Reset",
+      "text": "Doorway chest opener, 3x30 sec + band (or towel) pull-aparts, 3x15. Rounded shoulders from typing pull your chest tight — this actively counters it. Best done on a mid-morning break, before the hunch sets in for the afternoon.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 5,
+      "tag": "Upper Back Mobility",
+      "text": "Open-book stretch, 8/side + cat-cow on your chair (or floor), 10 reps. Hours of hunching toward a screen locks up your thoracic spine (mid-back) — it stops rotating the way it should. Do this on your mid-morning break, the first stretch of tightness usually shows up by then.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 6,
+      "tag": "Breathing Reset",
+      "text": "5 minutes of diaphragmatic breathing (hand on belly, 4 sec in / 6 sec out) + 10 standing reach-up breaths. A hunched desk posture compresses your diaphragm, so you shift to shallow chest breathing without noticing — which quietly feeds the 2-4pm energy crash. Do this the moment you feel that crash start today.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 7,
+      "tag": "Halfway Check",
+      "text": "Rest day. Compare today's 2-4pm energy to Day 1. Note it — even a small shift counts. This is the checkpoint, not the finish line.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 8,
+      "tag": "Neck & Traps Release",
+      "text": "Chin tucks, 3x10 + upper trap stretch, 30 sec/side + shoulder rolls, 10 reps. Forward head posture from staring at a screen loads your neck with extra weight your traps have to hold all day. Do this right after your last video call — that's when the strain is worst.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 9,
+      "tag": "Full-Body Desk Circuit",
+      "text": "3 rounds: 10 chair squats, 10 wall push-ups, 10 standing band rows (or towel rows), 20-sec wall sit. This ties together hips, chest, back, and legs in one hit — everything that gets undone by a chair. Do it on your lunch break, away from your desk.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 10,
+      "tag": "Wrist & Forearm Care",
+      "text": "Wrist flexor stretch, 30 sec/side + wrist extensor stretch, 30 sec/side + forearm rolls, 10/direction. Typing all day loads the same small muscles over and over with zero recovery. Do this right before your busiest typing block of the day — not after, prevention beats undoing.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 11,
+      "tag": "Lower Back Release",
+      "text": "Cat-cow, 10 reps + child's pose, 45 sec + standing back extension, 10 reps. Hours of sitting compress your lumbar spine — it needs to move the opposite direction to reset. Do this at the very end of the workday, before you sit again for dinner or the commute.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 12,
+      "tag": "Energy Circuit",
+      "text": "5 minutes: alternate 30 sec jumping jacks / 30 sec step-ups (stairs or a low box) / 30 sec rest, repeat. This is a deliberate cardio spike, not a stretch — timed on purpose for the exact window your body wants to shut down. Do this at 2pm today, right as the crash usually starts, not after it hits.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 13,
+      "tag": "Full Integration",
+      "text": "One combined circuit using your favorites from this challenge: couch stretch 45 sec/side + doorway chest opener 30 sec + glute bridges 3x15 + band pull-aparts 3x15. This is everything working together — hips, chest, glutes, upper back — the whole chain sitting breaks down. Do it at the end of your workday.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 14,
+      "tag": "Finish",
+      "text": "Rest day. Re-answer Day 1's questions: when did your energy crash today, and where were you tightest at day's end? Compare directly to what you wrote 14 days ago.",
+      "hasExtraTracker": true
+    }
+  ],
+  "extraMechanic": {
+    "name": "Hourly Movement Snack",
+    "description": "One 30-second move at the top of every work hour — separate from your main daily mission. Pick any: seated glute squeeze (10 sec hold x3), ankle circles (10/direction), neck rolls (5/direction), shoulder blade squeezes (10 reps), or a standing reach-up.",
+    "trackType": "count",
+    "target": 8,
+    "unit": "snacks"
+  }
+}

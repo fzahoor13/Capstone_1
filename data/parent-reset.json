@@ -1,0 +1,100 @@
+{
+  "id": "parent-reset",
+  "title": "The 20-Minute Parent Reset",
+  "tagline": "Fits inside naptime",
+  "audience": "For parents of young kids with no dedicated hour to themselves.",
+  "accentColor": "#4E7FBF",
+  "days": [
+    {
+      "day": 1,
+      "tag": "Baseline",
+      "text": "No workout today. Note your realistic windows this week: nap times, bedtime, early morning before anyone's up. Pick ONE 20-minute slot you'll protect for this challenge — write down which one.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 2,
+      "tag": "Floor Time Circuit",
+      "text": "4 rounds: 10 squats, 10 incline push-ups (on the couch), 20-sec plank, 10 glute bridges. All done on the living room floor — stay in the room with your kid, no equipment, no separate space needed.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 3,
+      "tag": "Couch Cardio",
+      "text": "5 minutes: alternate 10 step-ups onto a low couch cushion or stair / 10 standing knee lifts. Your kid can hand you \"go\" signals or just watch from the floor — this needs zero clear space beyond your living room.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 4,
+      "tag": "Toy Cleanup Workout",
+      "text": "Turn tidy-up time into your session: 15 reps of squat-to-pick-up (bend at the knees, not the back) gathering toys into a bin, then 10 reverse lunges carrying the bin to its shelf. Cleanup gets done and so does your workout — same 10 minutes either way.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 5,
+      "tag": "Stroller Session",
+      "text": "20-minute brisk stroller walk. Add 5 stroller squats every 5 minutes if you want more.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 6,
+      "tag": "Kitchen Counter Break",
+      "text": "While something's heating or a bottle's warming: 15 counter push-ups + 15 calf raises + 20-sec counter plank hold. Stolen minutes, no separate time block needed — do it wherever you're already standing and waiting.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 7,
+      "tag": "Halfway Check",
+      "text": "Rest day. Which of the last 6 days actually happened as planned, and which got interrupted? No judgment — just notice the pattern so you can protect tomorrow's slot better.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 8,
+      "tag": "Carry Strength",
+      "text": "3 rounds: 10 goblet-hold squats (hold your child or a loaded diaper bag at chest height) + 20-second farmer carry down the hallway and back. Lifting and carrying your kid all day is real load-bearing work — this makes it stronger and safer on your joints, not just something to survive.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 9,
+      "tag": "Nap-Window Sprint",
+      "text": "Set a timer for 15 minutes. 3 rounds, no rest between exercises: 12 squats, 12 push-ups (knees OK), 15 mountain climbers, 30-sec plank. Built for exactly one nap window.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 10,
+      "tag": "Living Room Laps",
+      "text": "10 minutes: pace a lap route through your living room (or baby-wear and walk) alternating 30 seconds normal pace with 30 seconds of walking lunges. Works whether you're soothing a baby to sleep or just need to move without leaving the room.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 11,
+      "tag": "Bedtime Wind-Down",
+      "text": "After the bedtime routine, in the dim light of the kid's room or hallway: seated forward fold 45 sec, standing quad stretch 30 sec/side, child's pose 45 sec. Quiet, low-key, no equipment — this closes the day instead of adding a demand to it.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 12,
+      "tag": "Two-for-One Playtime",
+      "text": "10 minutes of active play that doubles as your workout: 10 crawling races across the room, 10 \"airplane\" holds (lie back, lift your child overhead — builds shoulders and core), 10 squat-and-lift-to-standing. Playtime and workout time are the same 10 minutes today.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 13,
+      "tag": "Your Circuit",
+      "text": "Pick your 3 favorite exercises from the last 12 days and do 3 rounds of 10 reps each, wherever fits — floor, kitchen, or stroller. This is the one you get to build yourself.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 14,
+      "tag": "Finish",
+      "text": "Rest day. Which of the 14 days actually felt doable? Circle those — that's your real routine going forward, not the ones you \"should\" keep doing.",
+      "hasExtraTracker": true
+    }
+  ],
+  "extraMechanic": {
+    "name": "5-Minute Win Bank",
+    "description": "5 optional micro-moves (60-90 sec each) you can log any time the main mission isn't possible, so a missed full session doesn't feel like a fail: wall sit while brushing teeth, calf raises while washing bottles, squats while waiting for the microwave, arm circles during a phone call, standing marches while stirring dinner.",
+    "trackType": "count",
+    "target": 5,
+    "unit": "wins"
+  }
+}

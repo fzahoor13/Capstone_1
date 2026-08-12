@@ -1,0 +1,101 @@
+{
+  "id": "first-steps",
+  "title": "First Steps",
+  "tagline": "Before you ever set foot in a gym",
+  "audience": "For true beginners who don't know what to do and don't want to be watched while figuring it out.",
+  "accentColor": "#C9932E",
+  "days": [
+    {
+      "day": 1,
+      "tag": "Baseline",
+      "text": "No workout today — just this. Write down what specifically feels intimidating about a gym: is it the equipment, being watched, or not knowing the routine? Naming the actual fear (not just \"I'm nervous\") makes it easier to check off one piece at a time.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 2,
+      "tag": "Home Basics",
+      "text": "Learn 4 moves you'll use all challenge: bodyweight squat, incline push-up, glute bridge, standing march. 2 sets of 10 each, focus entirely on form, not speed.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 3,
+      "tag": "Gym Vocabulary",
+      "text": "No workout. Read through a \"gym terms\" cheat sheet: rep (one repetition of a move), set (a group of reps), superset (two exercises back-to-back with no rest), machine vs. free weight, warm-up set (a lighter round before your working weight). You'll recognize these on Day 4.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 4,
+      "tag": "Confidence Walk",
+      "text": "If accessible, walk into a gym (or a gym's website/app) and just LOOK — don't work out. Identify 3 machines you now recognize by name from Day 3. If no gym access, watch a 5-minute \"gym tour\" video instead.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 5,
+      "tag": "Home Basics: Level 2",
+      "text": "Same 4 moves from Day 2, now 3 sets of 10 — plus one new one: wall sit, hold for 20 seconds. You already own the fundamentals; this just adds one more tool to the set.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 6,
+      "tag": "Reading a Gym Floor",
+      "text": "No workout. Learn the typical zones of a gym floor: cardio machines near the entrance, free weights and racks in the middle, machines along the walls, stretching mats off to the side. Knowing the layout in advance means Day 4's walk-in feeling won't repeat itself blind next time.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 7,
+      "tag": "Halfway Check",
+      "text": "Rest day. Re-read your Day 1 fears. Has anything shifted, even slightly?",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 8,
+      "tag": "Your First \"Workout\"",
+      "text": "Structure today like a real gym session: 1 warm-up set (half your normal reps, easy pace) then 2 working sets of squats, push-ups, glute bridges, and marches — 10 reps each. This is the same rep/set language from Day 3, just applied for real.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 9,
+      "tag": "What to Bring, What's Normal",
+      "text": "No workout. Read through gym etiquette basics: wipe down a machine after use, re-rack weights when you're done, don't hover near someone mid-set. These are the unwritten rules everyone else already knows — now you do too.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 10,
+      "tag": "New Move + Superset",
+      "text": "Add reverse lunges, 2x10/side. Then practice the \"superset\" concept from Day 3 at home: pair squats and push-ups back-to-back with no rest between, 3 rounds. You're not just doing more moves — you're using real gym structure.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 11,
+      "tag": "One Machine, Deep Dive",
+      "text": "No workout. Pick one machine (treadmill or leg press are good starting points) and read or watch exactly how it works — how to adjust it, how to start, how to stop safely. Walking up to a specific, familiar machine feels completely different from walking up to an unknown one.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 12,
+      "tag": "Full Circuit",
+      "text": "Timed circuit using everything you've learned: 15 minutes, 3 rounds of squats, incline push-ups, glute bridges, reverse lunges, wall sit (20 sec), 10 each unless noted. This is the first time you're moving with real intensity — and you already know every move in it.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 13,
+      "tag": "Plan Your Visit",
+      "text": "No workout. Write out an actual script: what you'll do first when you walk in, and one sentence you could say to a staff member if you need help (\"Could you show me how to adjust this machine?\" works fine). Planning removes the improvising that makes new situations stressful.",
+      "hasExtraTracker": true
+    },
+    {
+      "day": 14,
+      "tag": "Finish",
+      "text": "Rest day. Write one sentence: what would you tell yourself on Day 1 if you could go back?",
+      "hasExtraTracker": true
+    }
+  ],
+  "extraMechanic": {
+    "name": "Confidence Score",
+    "description": "Log a confidence score from 1-10 every day alongside your physical completion. For this challenge, the win isn't just the workout — it's the fear going down.",
+    "trackType": "scale",
+    "min": 1,
+    "max": 10,
+    "unit": "confidence"
+  }
+}
